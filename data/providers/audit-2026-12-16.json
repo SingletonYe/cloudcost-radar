@@ -6,16 +6,7 @@
     "linode",
     "contabo"
   ],
-  "changes": [
-    {
-      "provider": "hetzner",
-      "url": "https://www.hetzner.com/cloud/",
-      "detected": "2026-12-16",
-      "reason": "price tokens changed",
-      "previous_tokens": 4,
-      "current_tokens": 4
-    }
-  ],
+  "changes": [],
   "verified_dates_refreshed": [
     "s-1vcpu-1gb",
     "s-2vcpu-2gb",

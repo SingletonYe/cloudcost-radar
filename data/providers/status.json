@@ -18,7 +18,7 @@
     "last_checked": "2026-12-16",
     "last_price_change": "2026-11-19",
     "needs_price_review": true,
-    "normalized_sha256": "6d80936a373bb6e6",
+    "normalized_sha256": "9c3167681c82da70",
     "price_token_count": 40,
     "price_tokens_sha256": "913df6f7bfeb5149",
     "url": "https://www.digitalocean.com/pricing/droplets"
@@ -42,7 +42,7 @@
     "last_checked": "2026-12-16",
     "last_price_change": null,
     "needs_price_review": false,
-    "normalized_sha256": "621a32edfdd8c2ca",
+    "normalized_sha256": "4413747602092e2d",
     "price_token_count": 126,
     "price_tokens_sha256": "c635f9c0d97c2d65",
     "url": "https://aws.amazon.com/lightsail/pricing/"
@@ -74,11 +74,11 @@
   "ovhcloud": {
     "first_seen": "2026-10-19",
     "http": "ok:200",
-    "last_body_change": "2026-12-15",
+    "last_body_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_price_change": null,
     "needs_price_review": false,
-    "normalized_sha256": "efa66967d8ab8454",
+    "normalized_sha256": "703a2daf436ff060",
     "price_token_count": 6,
     "price_tokens_sha256": "cbcfe0f3982cfe8e",
     "url": "https://www.ovhcloud.com/en/vps/"
@@ -98,11 +98,11 @@
   "scaleway": {
     "first_seen": "2026-10-19",
     "http": "ok:200",
-    "last_body_change": "2026-11-05",
+    "last_body_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_price_change": null,
     "needs_price_review": false,
-    "normalized_sha256": "c5af55ae30107f33",
+    "normalized_sha256": "d9d13d03814488d7",
     "price_token_count": 5,
     "price_tokens_sha256": "264aa219c41b8507",
     "url": "https://www.scaleway.com/en/pricing/"
